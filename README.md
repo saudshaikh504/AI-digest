@@ -1,4 +1,4 @@
-# AI Digest
+# AI Updates
 
 A daily AI news briefing delivered to your inbox each morning. Aggregates headlines from 12 AI-focused RSS feeds, filters for signal over noise, and uses Gemini to write a clean summary of the 5–8 most important stories.
 
